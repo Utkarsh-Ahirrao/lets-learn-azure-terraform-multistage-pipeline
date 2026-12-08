@@ -65,7 +65,7 @@ stages:
         steps:
         - task: TerraformInstaller@1
           inputs:
-            terraformVersion: 'latest'
+            terraformVersion: 'latest' # 👈 Replace with the Terraform version your code uses (avoid 'latest')
 
         - task: TerraformTask@5
           displayName: "init-process"
